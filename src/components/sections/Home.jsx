@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
-import { faArrowRight, faPaperPlane } from "@fortawesome/free-solid-svg-icons"
+import { faDownload } from "@fortawesome/free-solid-svg-icons"
+import { faGithub } from "@fortawesome/free-brands-svg-icons"
 
 export const Home = () => {
   const roles = ["Full-stack Developer", "React Specialist", "Problem Solver", "Tech Tutor"]
@@ -81,27 +82,25 @@ export const Home = () => {
           deployment.
         </p>
 
-        <div className="flex flex-col sm:flex-row justify-center gap-4 animate-slide-up" style={{ animationDelay: '0.4s' }}>
+        <div className="flex justify-center gap-4 animate-slide-up" style={{ animationDelay: '0.4s' }}>
           <a
-            href="#projects"
-            className="group relative bg-blue-500 text-white py-3 px-8 rounded-lg font-medium overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(59,130,246,0.4)]"
+            href="/Mezue-Tochukwu-CV.pdf"
+            download="Mezue-Tochukwu-CV.pdf"
+            className="inline-flex items-center justify-center gap-2 border border-blue-500/50 text-blue-400 py-3 px-8 rounded-lg font-medium transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(59,130,246,0.2)] hover:bg-blue-500/10"
           >
-            <span className="relative z-10 flex items-center justify-center gap-2">
-              View Projects
-              <FontAwesomeIcon
-                icon={faArrowRight}
-                className="w-4 h-4 group-hover:translate-x-1 transition-transform"
-              />
-            </span>
-            <span className="absolute inset-0 bg-gradient-to-r from-blue-600 to-blue-800 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+            <FontAwesomeIcon icon={faDownload} className="w-4 h-4" />
+            Download CV
           </a>
 
           <a
-            href="#contact"
-            className="inline-flex items-center justify-center gap-2 border border-blue-500/50 text-blue-400 py-3 px-8 rounded-lg font-medium transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(59,130,246,0.2)] hover:bg-blue-500/10"
+            href="https://github.com/teejayrulez"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub profile"
+            title="GitHub"
+            className="self-center inline-flex items-center justify-center w-12 h-12 shrink-0 border border-blue-500/50 text-blue-400 text-xl rounded-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(59,130,246,0.2)] hover:bg-blue-500/10"
           >
-            <FontAwesomeIcon icon={faPaperPlane} className="w-4 h-4" />
-            Contact Me
+            <FontAwesomeIcon icon={faGithub} />
           </a>
         </div>
 
