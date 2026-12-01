@@ -21,12 +21,12 @@ const projects = [
     githubLabel: "Github",
   },
   {
-    title: "Bright Tech Solution",
-    description: "A financial knowledge platform covering savings, budgeting, and smart money management strategies.",
-    tech: ["HTML", "CSS", "JavaScript"],
-    link: "https://brightechsolution.vercel.app/",
-    github: "https://github.com/teejayrulez/BTS-site",
-    githubLabel: "Github (Private)",
+    title: "ReelHouse",
+    description: "A movie discovery site powered by the TMDB API, where you can browse the latest releases, filter by genre, and search by title or year.",
+    tech: ["React", "TailwindCSS", "TMDB API"],
+    link: "https://movie-site-three-eta.vercel.app/",
+    github: "https://github.com/teejayrulez/movie-site",
+    githubLabel: "Github",
   },
   {
     title: "ObserverTask",
