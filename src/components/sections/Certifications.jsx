@@ -3,7 +3,6 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import {
   faGraduationCap,
   faRocket,
-  faPhone,
   faEnvelope,
 } from "@fortawesome/free-solid-svg-icons"
 import { faLinkedin } from "@fortawesome/free-brands-svg-icons"
@@ -62,20 +61,7 @@ export const Certifications = () => {
         <RevealOnScroll delay={300} direction="up">
           <div className="mt-12 glass rounded-2xl p-6 sm:p-8">
             <h3 className="text-lg font-bold mb-6 text-center text-gradient">Quick Contact</h3>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              <a
-                href="tel:+2348152669241"
-                className="flex items-center gap-3 p-4 rounded-xl bg-white/5 hover:bg-blue-500/10 hover:border-blue-500/30 border border-white/5 transition-all duration-300 group"
-              >
-                <FontAwesomeIcon
-                  icon={faPhone}
-                  className="text-blue-400 group-hover:scale-110 transition-transform"
-                />
-                <div>
-                  <div className="text-xs text-gray-500">Phone</div>
-                  <div className="text-sm text-gray-200">+234-815-266-9241</div>
-                </div>
-              </a>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <a
                 href="mailto:teejaymezue8@gmail.com"
                 className="flex items-center gap-3 p-4 rounded-xl bg-white/5 hover:bg-blue-500/10 hover:border-blue-500/30 border border-white/5 transition-all duration-300 group"
